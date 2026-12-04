@@ -1,46 +1,46 @@
 # Search/Glue/Ingestion · open PRs
 
-_Auto-generated 2026-12-04 08:58 UTC · covers 7 repos in `moodys-ma-mdc` · excludes `mdc-data-etl-mwaa-operational-glue`_
+_Auto-generated 2026-12-04 21:54 UTC · covers 7 repos in `moodys-ma-mdc` · excludes `mdc-data-etl-mwaa-operational-glue`_
 
-**[🔗 Open this view on GitHub search](https://github.com/search?q=is%3Apr%20is%3Aopen%20repo%3Amoodys-ma-mdc/mdc-data-search-glue%20repo%3Amoodys-ma-mdc/mdc-data-search-quality-scripts%20repo%3Amoodys-ma-mdc/mdc-data-search%20repo%3Amoodys-ma-mdc/mdc-data-private-search-api%20repo%3Amoodys-ma-mdc/mdc-data-search-quepid%20repo%3Amoodys-ma-mdc/mdc-data-etl-flaghub-glue%20repo%3Amoodys-ma-mdc/mdc-data-search-preprocessing&type=pullrequests&s=updated&o=desc)** — paste into Slack, pin in Confluence. Add `author:@me` to scope to yourself.
+**[🔗 Open this view on GitHub search](https://github.com/search?q=is%3Apr%20is%3Aopen%20repo%3Amoodys-ma-mdc/mdc-data-search-quality-scripts%20repo%3Amoodys-ma-mdc/mdc-data-search%20repo%3Amoodys-ma-mdc/mdc-data-search-solr%20repo%3Amoodys-ma-mdc/mdc-data-search-glue%20repo%3Amoodys-ma-mdc/mdc-data-private-search-api%20repo%3Amoodys-ma-mdc/mdc-data-search-quepid%20repo%3Amoodys-ma-mdc/mdc-data-etl-flaghub-glue&type=pullrequests&s=updated&o=desc)** — paste into Slack, pin in Confluence. Add `author:@me` to scope to yourself.
 
-**Stats:** 5 active today · 34 stale (>30d) · 8 dependabot · 18 drafts · **52 total**
+**Stats:** 4 active today · 27 stale (>30d) · 7 dependabot · 16 drafts · **44 total**
 
-<details><summary><b>mdc-data-search-glue</b> · 13 PRs</summary>
+<details><summary><b>mdc-data-search</b> · 12 PRs</summary>
 
 | PR | Title | Author | Age |
 |---|---|---|---|
-| [#2989](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2989) | [MDCPT-102354] Remove the 10 private-pdf Kinesis streams | `ahmedhamdyse` | **today** |
+| [#674](https://github.com/moodys-ma-mdc/mdc-data-search/pull/674) | [MDCPT-116343] Declare MGM address fields in the organization compone… _(draft)_ | `dave-moody` | **today** |
+| [#663](https://github.com/moodys-ma-mdc/mdc-data-search/pull/663) | [MDCPT-118168] Add country-aware natref forms to /mgm/search and fix… | `dave-moody` | **today** |
+| [#671](https://github.com/moodys-ma-mdc/mdc-data-search/pull/671) | [MDCPT-108595] Ignore OpenSearch scores in the replay diff and compar… | `SeanFortney-Moodys` | **today** |
+| [#661](https://github.com/moodys-ma-mdc/mdc-data-search/pull/661) | [MDCPT-116933] Make the OpenSearch retry count configurable _(draft)_ | `ahmedhamdyse` | 3d |
+| [#660](https://github.com/moodys-ma-mdc/mdc-data-search/pull/660) | [MDCPT-115804] Fix the review's "fix before merge" items on the FastA… | `SeanFortney-Moodys` | 4d |
+| [#656](https://github.com/moodys-ma-mdc/mdc-data-search/pull/656) | [MDCPT-116934] Right-size search-api tasks to 2 vCPU / 4 GB _(draft)_ | `ahmedhamdyse` | 14d |
+| [#654](https://github.com/moodys-ma-mdc/mdc-data-search/pull/654) | [MDCPT-115804] feat: cut over search-api from Flask to FastAPI _(draft)_ | `aftimosm` | 15d |
+| [#590](https://github.com/moodys-ma-mdc/mdc-data-search/pull/590) | [MDCPT-105804] Run anonymous-api contract tests post-deploy and via m… _(draft)_ | `aftimosm` | 29d |
+| [#583](https://github.com/moodys-ma-mdc/mdc-data-search/pull/583) | [MDCPT-105804] Add schemathesis contract tests for search-api endpoin… _(draft)_ | `aftimosm` | ~4w |
+| [#587](https://github.com/moodys-ma-mdc/mdc-data-search/pull/587) | [MDCPT-112768] SigV4 private API Gateway with verified caller ARN for… _(draft)_ | `aftimosm` | ~4w |
+| [#483](https://github.com/moodys-ma-mdc/mdc-data-search/pull/483) | [MDCPT-107148] Deploy search-api in eu-central-1 | `ahmedhamdyse` | ~8w |
+| [#461](https://github.com/moodys-ma-mdc/mdc-data-search/pull/461) | Chore/schemathesis search poc _(draft)_ | `aftimosm` | ~3mo |
+
+</details>
+
+<details><summary><b>mdc-data-search-glue</b> · 12 PRs</summary>
+
+| PR | Title | Author | Age |
+|---|---|---|---|
 | [#2980](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2980) | [MDCPT-102354] Remove the private-pdf jobs, streams and code from Glue | `ahmedhamdyse` | **today** |
-| [#2987](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2987) | [MDCPT-117025] Add delete_old_chunks and Q4 to 2026 research semantic… | `KavyaOS` | **today** |
-| [#2977](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2977) | [CHORE] Use a percent batch size for the eu-central-1 realtime rollin… _(draft)_ | `aftimosm` | 13d |
+| [#2987](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2987) | [MDCPT-117025] Add delete_old_chunks and Q4 to 2026 research semantic… | `KavyaOS` | 1d |
+| [#2977](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2977) | [CHORE] Use a percent batch size for the eu-central-1 realtime rollin… _(draft)_ | `aftimosm` | 14d |
 | [#2969](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2969) | [MDCPT-113186] Migrate orchestrator S3 utils to libs/shared | `KavyaOS` | 15d |
-| [#2959](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2959) | [MDCPT-115664] Step 1 of 2: deregister the production realtime scalab… _(draft)_ | `ahmedhamdyse` | 17d |
-| [#2960](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2960) | [MDCPT-115664] Step 2 of 2: take production to GPU, 2/4 in us-east-1… _(draft)_ | `ahmedhamdyse` | 17d |
-| [#2950](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2950) | [CHORE] Re-enable gzipping OpenSearch request bodies | `mkr` | 20d |
+| [#2959](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2959) | [MDCPT-115664] Step 1 of 2: deregister the production realtime scalab… _(draft)_ | `ahmedhamdyse` | 18d |
+| [#2960](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2960) | [MDCPT-115664] Step 2 of 2: take production to GPU, 2/4 in us-east-1… _(draft)_ | `ahmedhamdyse` | 18d |
+| [#2950](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2950) | [CHORE] Re-enable gzipping OpenSearch request bodies | `mkr` | 21d |
 | [#2887](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2887) | [CHORE] Research sector: batch taxonomy lookups via reference/multi _(draft)_ | `michael-zehngut` | ~6w |
 | [#2656](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2656) | [CHORE] Change CODEOWNERS to mdc-search team | `aftimosm` | ~6mo |
 | [#2520](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2520) | Revert "[CHORE] revert-OS-authentication-to-unblock-STG" | `KavyaOS` | ~8mo |
 | [#2429](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2429) | [CHORE] Add S3 and OS audit job for local dev | `willimarmei` | ~9mo |
 | [#2365](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2365) | [CHORE] Update Antropic lib _(draft)_ | `sstults-non-empl` | ~9mo |
-
-</details>
-
-<details><summary><b>mdc-data-search</b> · 11 PRs</summary>
-
-| PR | Title | Author | Age |
-|---|---|---|---|
-| [#671](https://github.com/moodys-ma-mdc/mdc-data-search/pull/671) | [MDCPT-108595] Ignore OpenSearch scores in the replay diff and compar… | `SeanFortney-Moodys` | **today** |
-| [#663](https://github.com/moodys-ma-mdc/mdc-data-search/pull/663) | [MDCPT-118168] Add country-aware natref forms to /mgm/search and fix… | `dave-moody` | **today** |
-| [#661](https://github.com/moodys-ma-mdc/mdc-data-search/pull/661) | [MDCPT-116933] Make the OpenSearch retry count configurable _(draft)_ | `ahmedhamdyse` | 2d |
-| [#660](https://github.com/moodys-ma-mdc/mdc-data-search/pull/660) | [MDCPT-115804] Fix the review's "fix before merge" items on the FastA… | `SeanFortney-Moodys` | 3d |
-| [#656](https://github.com/moodys-ma-mdc/mdc-data-search/pull/656) | [MDCPT-116934] Right-size search-api tasks to 2 vCPU / 4 GB _(draft)_ | `ahmedhamdyse` | 13d |
-| [#654](https://github.com/moodys-ma-mdc/mdc-data-search/pull/654) | [MDCPT-115804] feat: cut over search-api from Flask to FastAPI _(draft)_ | `aftimosm` | 14d |
-| [#590](https://github.com/moodys-ma-mdc/mdc-data-search/pull/590) | [MDCPT-105804] Run anonymous-api contract tests post-deploy and via m… _(draft)_ | `aftimosm` | 28d |
-| [#583](https://github.com/moodys-ma-mdc/mdc-data-search/pull/583) | [MDCPT-105804] Add schemathesis contract tests for search-api endpoin… _(draft)_ | `aftimosm` | 29d |
-| [#587](https://github.com/moodys-ma-mdc/mdc-data-search/pull/587) | [MDCPT-112768] SigV4 private API Gateway with verified caller ARN for… _(draft)_ | `aftimosm` | ~4w |
-| [#483](https://github.com/moodys-ma-mdc/mdc-data-search/pull/483) | [MDCPT-107148] Deploy search-api in eu-central-1 | `ahmedhamdyse` | ~8w |
-| [#461](https://github.com/moodys-ma-mdc/mdc-data-search/pull/461) | Chore/schemathesis search poc _(draft)_ | `aftimosm` | ~3mo |
 
 </details>
 
@@ -53,21 +53,6 @@ _Auto-generated 2026-12-04 08:58 UTC · covers 7 repos in `moodys-ma-mdc` · exc
 | [#277](https://github.com/moodys-ma-mdc/mdc-data-search-quality-scripts/pull/277) | [MDCPT-65580] Tooling _(draft)_ | `mkr` | ~7mo |
 | [#285](https://github.com/moodys-ma-mdc/mdc-data-search-quality-scripts/pull/285) | [CHORE] Current INFO SK -> LCM index document conversion lambda _(draft)_ | `david-fisher` | ~7mo |
 | [#99](https://github.com/moodys-ma-mdc/mdc-data-search-quality-scripts/pull/99) | [MDCPT-31210] Code for structured chunk query evaluation / export _(draft)_ | `mkr` | ~3y |
-
-</details>
-
-<details><summary><b>mdc-data-search-preprocessing</b> · 8 PRs</summary>
-
-| PR | Title | Author | Age |
-|---|---|---|---|
-| [#595](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/595) | [MDCPT-109522] Remove unused fields from debt ingestion _(draft)_ | `lkocharian` | ~6w |
-| [#572](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/572) | Revert "[CHORE] Reverting OS authentication to unblock STG" | `KavyaOS` | ~8mo |
-| [#570](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/570) | Bump requests from 2.32.3 to 2.33.0 | `dependabot[bot]` | ~8mo |
-| [#561](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/561) | Revert "[MDCPT-74831] org glue cutover" _(draft)_ | `joellerobinson` | ~11mo |
-| [#519](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/519) | [MDCPT-65425] Processing queries in parallel and in batches | `sstults-non-empl` | ~1y |
-| [#525](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/525) | [MDCPT-65232] Ingest Additional Metadata to Add to Type-Ahead UI. | `ahmedhamdyse` | ~1y |
-| [#524](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/524) | [MDCPT-65159] Proactively requesting all INFO SKs for organizationV2… _(draft)_ | `mkr` | ~1y |
-| [#498](https://github.com/moodys-ma-mdc/mdc-data-search-preprocessing/pull/498) | [CHORE] Revert "[MDCPT-60610] Add eu-central region" | `joellerobinson` | ~1y |
 
 </details>
 
@@ -93,7 +78,7 @@ _Auto-generated 2026-12-04 08:58 UTC · covers 7 repos in `moodys-ma-mdc` · exc
 
 </details>
 
-<sub>Repos with no open PRs: `mdc-data-search-quepid`, `mdc-data-etl-flaghub-glue`</sub>
+<sub>Repos with no open PRs: `mdc-data-search-solr`, `mdc-data-search-quepid`, `mdc-data-etl-flaghub-glue`</sub>
 
 ---
 
