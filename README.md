@@ -1,6 +1,6 @@
 # Search/Glue/Ingestion · open PRs
 
-_Auto-generated 2026-12-04 21:54 UTC · covers 7 repos in `moodys-ma-mdc` · excludes `mdc-data-etl-mwaa-operational-glue`_
+_Auto-generated 2026-12-05 03:29 UTC · covers 7 repos in `moodys-ma-mdc` · excludes `mdc-data-etl-mwaa-operational-glue`_
 
 **[🔗 Open this view on GitHub search](https://github.com/search?q=is%3Apr%20is%3Aopen%20repo%3Amoodys-ma-mdc/mdc-data-search-quality-scripts%20repo%3Amoodys-ma-mdc/mdc-data-search%20repo%3Amoodys-ma-mdc/mdc-data-search-solr%20repo%3Amoodys-ma-mdc/mdc-data-search-glue%20repo%3Amoodys-ma-mdc/mdc-data-private-search-api%20repo%3Amoodys-ma-mdc/mdc-data-search-quepid%20repo%3Amoodys-ma-mdc/mdc-data-etl-flaghub-glue&type=pullrequests&s=updated&o=desc)** — paste into Slack, pin in Confluence. Add `author:@me` to scope to yourself.
 
@@ -32,7 +32,7 @@ _Auto-generated 2026-12-04 21:54 UTC · covers 7 repos in `moodys-ma-mdc` · exc
 | [#2980](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2980) | [MDCPT-102354] Remove the private-pdf jobs, streams and code from Glue | `ahmedhamdyse` | **today** |
 | [#2987](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2987) | [MDCPT-117025] Add delete_old_chunks and Q4 to 2026 research semantic… | `KavyaOS` | 1d |
 | [#2977](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2977) | [CHORE] Use a percent batch size for the eu-central-1 realtime rollin… _(draft)_ | `aftimosm` | 14d |
-| [#2969](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2969) | [MDCPT-113186] Migrate orchestrator S3 utils to libs/shared | `KavyaOS` | 15d |
+| [#2969](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2969) | [MDCPT-113186] Migrate orchestrator S3 utils to libs/shared | `KavyaOS` | 16d |
 | [#2959](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2959) | [MDCPT-115664] Step 1 of 2: deregister the production realtime scalab… _(draft)_ | `ahmedhamdyse` | 18d |
 | [#2960](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2960) | [MDCPT-115664] Step 2 of 2: take production to GPU, 2/4 in us-east-1… _(draft)_ | `ahmedhamdyse` | 18d |
 | [#2950](https://github.com/moodys-ma-mdc/mdc-data-search-glue/pull/2950) | [CHORE] Re-enable gzipping OpenSearch request bodies | `mkr` | 21d |
